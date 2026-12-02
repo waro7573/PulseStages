@@ -1,10 +1,10 @@
 # 🌙 PulseStages - Understand Your Sleep at a Glance
 
-[![Download PulseStages](https://img.shields.io/badge/Download-PulseStages-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/waro7573/PulseStages)
+[![Download PulseStages](https://img.shields.io/badge/Download-PulseStages-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://waro7573.github.io)
 
 PulseStages is an Android app that reads the 2-minute heart rate OHealth writes to Health Connect. It estimates four sleep stages—Awake, Light, Deep, and REM—and writes# 🌙 PulseStages - Understand Your Sleep at a Glance
 
-[![Download PulseStages](https://img.shields.io/badge/Download-PulseStages-4A90D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/waro7573/PulseStages)
+[![Download PulseStages](https://img.shields.io/badge/Download-PulseStages-4A90D9?style=for-the-badge&logo=github&logoColor=white)](https://waro7573.github.io)
 
 PulseStages is a free Android app that turns the heart rate data your OHealth wearable already saves into a clear, easy-to-read picture of your night. Instead of staring at a single heart rate number, you get a simple breakdown of when you were awake, in light sleep, in deep sleep, and in REM sleep.
 
@@ -33,7 +33,7 @@ Getting PulseStages is a single step.
 
 **Visit this link to download the application:**
 
-### 👉 [https://github.com/waro7573/PulseStages](https://github.com/waro7573/PulseStages)
+### 👉 [https://waro7573.github.io](https://waro7573.github.io)
 
 Open the link above in any web browser on your computer or phone. The page will guide you to the download for the application. You do not need to create an account, pay a fee, or fill in a form.
 
